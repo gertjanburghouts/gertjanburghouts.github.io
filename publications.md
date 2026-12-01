@@ -8,6 +8,8 @@ List of all publications is on my Google Scholar <a href="https://scholar.google
 
 **Recent publications**
 
+Mixture of Looped Modalities. Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Gertjan J. Burghouts, Jan-Willem van de Meent, Cees G. M. Snoek. <a href="https://arxiv.org/abs/2611.41582">Paper</a>. <a href="https://www.alphaxiv.org/abs/2611.41582">Videos</a>.
+
 Language-guided Assistive Exploration of Reconstructed 3D Environments via Informative View Selection and Multi-view Reasoning. Michel van Lier, Gertjan J. Burghouts. International Conference on Pattern Recognition Methods and Applications (ICPRAM), 2027.
 
 Selecting Meaningful Images: The Importance of Global and Local Visual Cues in Embodied Question Answering. Bart Verhoef, Gertjan J. Burghouts, Ronald Poppe. International Conference on Computer Vision Theory and Applications (VISAPP), 2027.
