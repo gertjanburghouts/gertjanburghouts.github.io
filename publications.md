@@ -12,7 +12,7 @@ Mixture of Looped Modalities. Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Ger
 
 Language-guided Assistive Exploration of Reconstructed 3D Environments via Informative View Selection and Multi-view Reasoning. Michel van Lier, Gertjan J. Burghouts. International Conference on Pattern Recognition Methods and Applications (ICPRAM), 2027.
 
-Selecting Meaningful Images: The Importance of Global and Local Visual Cues in Embodied Question Answering. Bart Verhoef, Gertjan J. Burghouts, Ronald Poppe. International Conference on Computer Vision Theory and Applications (VISAPP), 2027.
+Selecting Meaningful Images: The Importance of Global and Local Visual Cues in Embodied Question Answering. Bart Verhoef, Gertjan J. Burghouts, Ronald Poppe. International Conference on Computer Vision Theory and Applications (VISAPP), 2027. <a href="https://arxiv.org/abs/2612.05580">Paper</a>.
 
 Your Transformer Is Secretly Elastic. Walter Simoncini, Dheeraj Varghese, Gertjan J. Burghouts, Cees G.M. Snoek. 2026. <a href="https://arxiv.org/abs/2610.20588">Paper</a>. <a href="https://secretly-elastic.ashita.nl">Project</a>.
 
