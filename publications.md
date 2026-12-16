@@ -8,6 +8,8 @@ List of all publications is on my Google Scholar <a href="https://scholar.google
 
 **Recent publications**
 
+BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget. Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek. <a href="https://arxiv.org/abs/2612.25139">Paper</a>.
+
 Mixture of Looped Modalities. Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Gertjan J. Burghouts, Jan-Willem van de Meent, Cees G. M. Snoek. <a href="https://arxiv.org/abs/2611.41582">Paper</a>. <a href="https://www.alphaxiv.org/abs/2611.41582">Videos</a>.
 
 Language-guided Assistive Exploration of Reconstructed 3D Environments via Informative View Selection and Multi-view Reasoning. Michel van Lier, Gertjan J. Burghouts. International Conference on Pattern Recognition Methods and Applications (ICPRAM), 2027.
