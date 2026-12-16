@@ -8,7 +8,7 @@ List of all publications is on my Google Scholar <a href="https://scholar.google
 
 **Recent publications**
 
-BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget. Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek. <a href="https://arxiv.org/abs/2612.25139">Paper</a>.
+BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget. Walter Simoncini, Dheeraj Varghese, Pedro M. P. Curvo, Gertjan J. Burghouts, Cees G. M. Snoek. <a href="https://arxiv.org/abs/2612.25139">Paper</a>. <a href="https://bandit.ashita.nl">Project.</a>
 
 Mixture of Looped Modalities. Pedro M. P. Curvo, Mohammad Mahdi Derakhshani, Gertjan J. Burghouts, Jan-Willem van de Meent, Cees G. M. Snoek. <a href="https://arxiv.org/abs/2611.41582">Paper</a>. <a href="https://www.alphaxiv.org/abs/2611.41582">Videos</a>.
 
